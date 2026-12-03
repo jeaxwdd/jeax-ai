@@ -103,6 +103,13 @@ Gemini API  ◄── مفتاحك، في localStorage على الجهاز فق�
 - Android SDK مع منصة API 36 وأدوات البناء
 - مفتاح Gemini API من [Google AI Studio](https://aistudio.google.com/app/apikey)
 
+### Clone
+
+```bash
+git clone https://github.com/jeaxwdd/jeax-ai.git
+cd jeax-ai
+```
+
 ### تشغيل واجهة الويب
 
 ```bash
@@ -191,6 +198,10 @@ docs/                    البنية وملاحظات الإصدار
 ## المساهمة
 
 نرحّب بالمشكلات وطلبات السحب. يُرجى قراءة [`CONTRIBUTING.md`](CONTRIBUTING.md) أولًا.
+
+- Issues: https://github.com/jeaxwdd/jeax-ai/issues
+- Pull requests: https://github.com/jeaxwdd/jeax-ai/pulls
+- Releases: https://github.com/jeaxwdd/jeax-ai/releases
 
 ## الرخصة
 

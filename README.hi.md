@@ -103,6 +103,13 @@ Gemini API  ◄── आपकी कुंजी, केवल डिवाइ
 - Android SDK (API 36 प्लेटफ़ॉर्म और build tools)
 - [Google AI Studio](https://aistudio.google.com/app/apikey) से Gemini API कुंजी
 
+### Clone
+
+```bash
+git clone https://github.com/jeaxwdd/jeax-ai.git
+cd jeax-ai
+```
+
 ### वेब UI चलाएँ
 
 ```bash
@@ -191,6 +198,10 @@ docs/                    आर्किटेक्चर और रिली�
 ## योगदान
 
 Issue और pull request का स्वागत है। कृपया पहले [`CONTRIBUTING.md`](CONTRIBUTING.md) पढ़ें।
+
+- Issues: https://github.com/jeaxwdd/jeax-ai/issues
+- Pull requests: https://github.com/jeaxwdd/jeax-ai/pulls
+- Releases: https://github.com/jeaxwdd/jeax-ai/releases
 
 ## लाइसेंस
 

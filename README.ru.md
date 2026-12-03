@@ -103,6 +103,13 @@ Gemini API  ◄── ваш ключ, только в localStorage устрой
 - Android SDK с платформой API 36 и build tools
 - Ключ Gemini API из [Google AI Studio](https://aistudio.google.com/app/apikey)
 
+### Clone
+
+```bash
+git clone https://github.com/jeaxwdd/jeax-ai.git
+cd jeax-ai
+```
+
 ### Запуск веб-интерфейса
 
 ```bash
@@ -191,6 +198,10 @@ docs/                    Архитектура и заметки о выпус�
 ## Участие
 
 Issues и pull requests приветствуются. Сначала прочитайте [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+- Issues: https://github.com/jeaxwdd/jeax-ai/issues
+- Pull requests: https://github.com/jeaxwdd/jeax-ai/pulls
+- Releases: https://github.com/jeaxwdd/jeax-ai/releases
 
 ## Лицензия
 

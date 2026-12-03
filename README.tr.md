@@ -103,6 +103,13 @@ Ayrıntı: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 - Android SDK (API 36 platformu ve build tools)
 - [Google AI Studio](https://aistudio.google.com/app/apikey) üzerinden alınmış Gemini API anahtarı
 
+### Clone
+
+```bash
+git clone https://github.com/jeaxwdd/jeax-ai.git
+cd jeax-ai
+```
+
 ### Web arayüzünü çalıştır
 
 ```bash
@@ -191,6 +198,10 @@ docs/                    Mimari ve sürüm notları
 ## Katkı
 
 Issue ve pull request'ler memnuniyetle karşılanır. Lütfen önce [`CONTRIBUTING.md`](CONTRIBUTING.md) dosyasını oku.
+
+- Issues: https://github.com/jeaxwdd/jeax-ai/issues
+- Pull requests: https://github.com/jeaxwdd/jeax-ai/pulls
+- Releases: https://github.com/jeaxwdd/jeax-ai/releases
 
 ## Lisans
 

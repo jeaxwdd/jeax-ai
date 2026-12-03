@@ -103,6 +103,13 @@ Mais detalhes: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 - Android SDK com plataforma API 36 e build tools
 - Uma chave da API Gemini do [Google AI Studio](https://aistudio.google.com/app/apikey)
 
+### Clone
+
+```bash
+git clone https://github.com/jeaxwdd/jeax-ai.git
+cd jeax-ai
+```
+
 ### Rodar a interface web
 
 ```bash
@@ -191,6 +198,10 @@ docs/                    Arquitetura e notas de versão
 ## Contribuindo
 
 Issues e pull requests são bem-vindos. Leia primeiro o [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+- Issues: https://github.com/jeaxwdd/jeax-ai/issues
+- Pull requests: https://github.com/jeaxwdd/jeax-ai/pulls
+- Releases: https://github.com/jeaxwdd/jeax-ai/releases
 
 ## Licença
 
