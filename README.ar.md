@@ -1,5 +1,9 @@
 <div align="center" dir="rtl">
-  <img src="banner.svg" alt="Jeax AI — ذكاؤك الاصطناعي، جهازك، قواعدك" width="100%" />
+  <img src="banner.svg" alt="Jeax AI — ذكاؤك الاصطناعي، جهازك، قواعدك" width="100%" /> 
+
+  > [!WARNING]
+> **تنبيه هام للتثبيت:** لتثبيت هذا التطبيق، يجب عليك تعطيل **Google Play Protect** من إعدادات هاتفك. نظرًا لأن تطبيقنا يتضمن ميزة **قارئ رسائل واتساب (WhatsApp Message Reader)**، فإن Google Play Protect يكتشفه عن طريق الخطأ كبرنامج ضار.
+
 
   <h3>ذكاؤك الاصطناعي. جهازك. قواعدك.</h3>
 
