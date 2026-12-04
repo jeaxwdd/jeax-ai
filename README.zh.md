@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="banner.svg" alt="Jeax AI — 你的 AI，你的设备，你的规则" width="100%" />
+  <img src="banner.svg" alt="Jeax AI — 你的 AI，你的设备，你的规则" width="100%" /> 
+
+  > [!WARNING]
+> **重要安装提示：** 要安装此应用程序，您必须在手机设置中禁用 **Google Play 保护机制 (Google Play Protect)**。由于我们的应用包含 **WhatsApp 消息阅读器** 功能，Google Play 保护机制会误将其识别为有害软件。
+
 
   <h3>你的 AI。你的设备。你的规则。</h3>
 
