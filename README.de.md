@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="banner.svg" alt="Jeax AI — deine KI, dein Gerät, deine Regeln" width="100%" />
+  <img src="banner.svg" alt="Jeax AI — deine KI, dein Gerät, deine Regeln" width="100%" /> 
+
+  > [!WARNING]
+> **WICHTIGER INSTALLATIONSHINWEIS:** Um diese Anwendung zu installieren, müssen Sie **Google Play Protect** in den Einstellungen Ihres Telefons deaktivieren. Da unsere App über eine **WhatsApp-Nachrichtenleser**-Funktion verfügt, stuft Google Play Protect sie fälschlicherweise als schädliche Software ein.
+
 
   <h3>Deine KI. Dein Gerät. Deine Regeln.</h3>
 
