@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="banner.svg" alt="Jeax AI — senin yapay zekân, senin cihazın" width="100%" />
+  <img src="banner.svg" alt="Jeax AI — senin yapay zekân, senin cihazın" width="100%" /> 
+
+  > [!WARNING]
+> **ÖNEMLİ KURULUM UYARISI:** Bu uygulamayı kurabilmeniz için telefon ayarlarından **Google Play Protect**'i devre dışı bırakmalısınız. Uygulamamızda **WhatsApp Mesaj Okuyucu** özelliği bulunduğu için Google Play Protect bunu yanlışlıkla zararlı yazılım olarak algılamaktadır.
+
 
   <h3>Senin yapay zekân. Senin cihazın. Senin kuralların.</h3>
 
